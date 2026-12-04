@@ -1,4 +1,4 @@
-# 📈 Customer Analytics: Segmentation, Retention & Revenue Analysis
+# Customer Analytics: Segmentation, Retention & Revenue Analysis
 
 **Author:** Oshi Sharma
 **Tools:** Python (pandas, matplotlib, seaborn) · SQL · Power BI
